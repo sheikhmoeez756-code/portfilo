@@ -70,15 +70,21 @@ export default function ProjectCard({ project, index, total, progress }: Project
                 {t.work.live}
                 <LuArrowUpRight className="size-4 transition-transform group-hover/link:-translate-y-0.5 group-hover/link:translate-x-0.5" />
               </a>
-              <a
-                href={project.source}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex h-11 items-center gap-2 rounded-full border border-border-strong px-5 text-sm font-medium transition-colors hover:bg-surface-2"
-              >
-                <FaGithub className="size-4" />
-                {t.work.source}
-              </a>
+              {project.source ? (
+                <a
+                  href={project.source}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex h-11 items-center gap-2 rounded-full border border-border-strong px-5 text-sm font-medium transition-colors hover:bg-surface-2"
+                >
+                  <FaGithub className="size-4" />
+                  {t.work.source}
+                </a>
+              ) : (
+                <span className="inline-flex h-11 items-center rounded-full border border-dashed border-border px-5 text-sm text-subtle">
+                  {t.work.privateSource}
+                </span>
+              )}
             </div>
           </div>
 

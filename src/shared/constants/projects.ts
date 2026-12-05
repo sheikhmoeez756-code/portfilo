@@ -1,4 +1,4 @@
-export type ProjectId = "leafora" | "kara" | "weather";
+export type ProjectId = "gapover" | "relay" | "leafora" | "kara" | "weather";
 
 export interface Project {
   id: ProjectId;
@@ -7,12 +7,34 @@ export interface Project {
   height: number;
   tags: string[];
   live: string;
-  source: string;
+  /** Omitted for client work whose code is private. */
+  source?: string;
   accent: string;
   year: string;
 }
 
 export const PROJECTS: Project[] = [
+  {
+    id: "gapover",
+    image: "/images/gapover.webp",
+    width: 960,
+    height: 600,
+    tags: ["WordPress", "PHP", "WooCommerce", "Custom plugins", "Claude API", "WP-CLI"],
+    live: "https://gapover.net",
+    accent: "#2dd4bf",
+    year: "2026",
+  },
+  {
+    id: "relay",
+    image: "/images/relay.webp",
+    width: 960,
+    height: 600,
+    tags: ["Next.js 15", "React 19", "TypeScript", "Prisma", "PostgreSQL", "Socket.IO", "Playwright"],
+    live: "https://relay-teal-seven.vercel.app",
+    source: "https://github.com/sheikhmoeez756-code/relay",
+    accent: "#a78bfa",
+    year: "2026",
+  },
   {
     id: "leafora",
     image: "/images/leafora.jpg",

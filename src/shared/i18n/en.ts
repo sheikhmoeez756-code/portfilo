@@ -36,8 +36,8 @@ const en = {
     stats: [
       { value: 8, suffix: "", label: "Playwright e2e specs" },
       { value: 2, suffix: "+", label: "Years shipping" },
-      { value: 3, suffix: "", label: "Live projects" },
-      { value: 100, suffix: "%", label: "Public source" },
+      { value: 5, suffix: "", label: "Live projects" },
+      { value: 4, suffix: "/5", label: "Public source" },
     ],
   },
 
@@ -66,7 +66,7 @@ const en = {
       },
       open: {
         title: "Public and auditable",
-        body: "Every project here is open source with a documented README, real commit history and the tests that back it. Judge how I work before we ever get on a call.",
+        body: "Every personal project here is open source with a documented README, real commit history and the tests that back it. Judge how I work before we ever get on a call.",
         cta: "View my GitHub",
       },
     },
@@ -86,11 +86,34 @@ const en = {
     label: "Selected work",
     title: "Featured",
     titleAccent: "projects",
-    subtitle: "Each one has a live demo and source you can read.",
+    subtitle: "Each one has a live demo; personal projects come with source you can read.",
+    privateSource: "Client project · private code",
     live: "Live demo",
     source: "Source",
     more: "More on GitHub",
     projects: {
+      gapover: {
+        title: "Gapover",
+        kind: "Client agency platform",
+        body: "The live platform for Gapover, a services agency: one WordPress site where clients order services, follow their projects and pay, and the team runs the work. A custom theme plus five custom plugins, launched December 2026.",
+        features: [
+          "Client portal with projects, approvals, files, messages and a calendar",
+          "Team task board, plus ordering with quotes and WooCommerce checkout",
+          "AI chatbot on Claude and OpenAI with WhatsApp handoff; 2FA and a security review before launch",
+        ],
+        imageAlt: "Gapover homepage: client portal hero with an approvals screen on a phone",
+      },
+      relay: {
+        title: "Relay",
+        kind: "Multi-tenant SaaS",
+        body: "An operations workspace for service companies: clients, a Kanban sales pipeline, projects, tickets, messages and a live dashboard. Every query is scoped to the user's company, and tests prove one company can't read another's data.",
+        features: [
+          "Six roles checked on the server from one permission table shared with the UI",
+          "Real-time notifications and messages over Socket.IO, plus Ctrl+K global search",
+          "24 tests (unit, PostgreSQL integration, Playwright e2e), Docker and GitHub Actions",
+        ],
+        imageAlt: "Relay dashboard with client, project, ticket and sales cards and a revenue chart",
+      },
       leafora: {
         title: "Leafora",
         kind: "Plant shop e-commerce",
@@ -161,6 +184,19 @@ const en = {
     title: "Experience &",
     titleAccent: "education",
     jobs: [
+      {
+        period: "Jul 2026 — Present",
+        role: "Freelance Full-Stack Developer",
+        company: "Gapover · Agency platform",
+        intro: "Built the replacement for Gapover’s legacy app: one WordPress platform where clients, the team and payments meet.",
+        points: [
+          "Custom theme and five custom plugins sharing one data model and role system",
+          "Client portal with projects, approvals, files, messages and a calendar; a team workspace with a task board",
+          "AI chatbot on the Anthropic Claude and OpenAI APIs, with an FAQ fallback and WhatsApp handoff",
+          "Service ordering with quotes and WooCommerce payments",
+          "Deployed to Hostinger staging with WP-CLI over SSH; wrote the admin guide and a security review, then fixed its findings",
+        ],
+      },
       {
         period: "Jan 2024 — Present",
         role: "Web Developer",
